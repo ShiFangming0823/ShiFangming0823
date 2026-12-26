@@ -10,7 +10,6 @@ class Researcher:
         self.university = "Shanghai University"
         self.degree = "Master's Degree (In Progress)"
         self.interests = ["AI Security", "AIGC Watermarking"]
-        self.status = "Open to PhD opportunities for Fall 2027 / Spring 2028"
 
     def contact_me(self):
         return "shifangming0823@shu.edu.cn"
@@ -18,7 +17,7 @@ class Researcher:
 
 ## 📊 GitHub Stats
 
-<p align="center">
+<p align="left">
   <img
     width="40%"
     src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ShiFangming0823&theme=nord_bright"
@@ -28,6 +27,9 @@ class Researcher:
     src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ShiFangming0823&theme=nord_bright"
   />
 </p>
+
+## 💻 Vibe-Life
+[![Tokens Stats](https://tokens.ci/api/embed/ShiFangming0823/svg?tokens=compact&cost=compact)](https://tokens.ci/u/ShiFangming0823)
 
 ## 💰 老实Coding，很枯燥吧？
 
